@@ -1,0 +1,10 @@
+Name: Ultrasphere
+Version: 1.0.0
+Title: Ultrasphere
+Desc: Introduce Impetal
+DLL: "Ultrasphere/bin/Debug/net452/Ultrasphere.dll"
+Dependencies:
+- Name: Quintessential
+  Version: 0.2.0
+- Name: Brimstone
+  Version: 2.0.0

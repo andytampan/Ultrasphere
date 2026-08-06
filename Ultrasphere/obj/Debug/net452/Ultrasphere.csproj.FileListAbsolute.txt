@@ -1,0 +1,10 @@
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\bin\Debug\net452\Ultrasphere.dll
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\bin\Debug\net452\Ultrasphere.pdb
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\obj\Debug\net452\Ultrasphere.csproj.AssemblyReference.cache
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\obj\Debug\net452\Ultrasphere.GeneratedMSBuildEditorConfig.editorconfig
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\obj\Debug\net452\Ultrasphere.AssemblyInfoInputs.cache
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\obj\Debug\net452\Ultrasphere.AssemblyInfo.cs
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\obj\Debug\net452\Ultrasphere.csproj.CoreCompileInputs.cache
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\obj\Debug\net452\Ultrasphere.sourcelink.json
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\obj\Debug\net452\Ultrasphere.dll
+D:\SteamLibrary\steamapps\common\Opus Magnum Modded\Mods\Ultrasphere\Ultrasphere\obj\Debug\net452\Ultrasphere.pdb
